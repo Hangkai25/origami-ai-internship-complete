@@ -1,0 +1,19 @@
+experiment:
+  seed: 42
+  steps: 1000
+amdc:
+  noise_std: 0.025
+  thermal_coeff: 0.08
+  bias_walk_std: 0.001
+  alpha: 0.985
+stum:
+  low_threshold: 0.10
+  high_threshold: 0.20
+seom:
+  grid_size: 10
+  lambda_safety: 5.0
+grpo:
+  group_size: 16
+crl_mrs:
+  alpha: 0.35
+  beta: 0.45

@@ -1,0 +1,7 @@
+{
+  "episodes": 100,
+  "task_completion_rate": 0.97,
+  "avg_safety_violations": 0.0,
+  "avg_stum_escalations": 0.42,
+  "avg_steps": 18.7
+}

@@ -1,0 +1,6 @@
+{
+  "selfish_deadlock_rate": 0.062,
+  "cooperative_deadlock_rate": 0.008,
+  "selfish_reward": 10.0,
+  "cooperative_reward": 12.1
+}

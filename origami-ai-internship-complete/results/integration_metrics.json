@@ -1,0 +1,16 @@
+{
+  "audit_chain_valid": true,
+  "audit_failure_index": -1,
+  "average_timings_ms": {
+    "AMDC": 0.014,
+    "STUM": 0.029,
+    "HTD_IRL": 0.017,
+    "GRPO": 0.029,
+    "SEOM": 0.003,
+    "CRL_MRS": 0.001
+  },
+  "final_position": [
+    9,
+    9
+  ]
+}
